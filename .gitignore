@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+storage/iq_ai.db
+storage/temp_uploaded*
+frontend/node_modules/
+frontend/dist/
+.venv/
+venv/
